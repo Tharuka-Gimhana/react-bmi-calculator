@@ -1,16 +1,35 @@
-# React + Vite
+# BMI Calculator 🧮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Body Mass Index (BMI) Calculator built with **React** and **Material UI (MUI)**. This project was created to practice React state management (`useState`) and MUI components.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Calculate BMI using weight (kg) and height (cm).
+- Clean and responsive user interface built with Material UI.
+- Instant reset functionality to clear input fields and results.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technologies Used
+- **React** (Vite)
+- **Material UI (MUI)**
+- **JavaScript (ES6+)**
 
-## React Compiler
+## 🚀 How to Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   ```
 
-## Expanding the ESLint configuration
+2. **Navigate to the project directory:**
+   ```bash
+   cd react-bmi-calculator
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
