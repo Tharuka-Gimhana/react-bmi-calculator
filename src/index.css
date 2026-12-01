@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bmi__body {
+  padding: 24px 48px;
+}
+
+.bmi__footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
